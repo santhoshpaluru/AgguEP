@@ -1,1 +1,1 @@
-# AgguEP
+Flappy Galli Face Edition. The uploaded portrait is used for the flying character and for both upper and lower obstacle walls. Deploy on Vercel: import this folder/repository, Framework Preset Other, Build Command blank, Output Directory .
